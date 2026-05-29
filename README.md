@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # vue-project
+=======
+# staje
+>>>>>>> 9e40a6f9b952f0de418c0196eae17bd9087c9d53
 
 This template should help get you started developing with Vue 3 in Vite.
 

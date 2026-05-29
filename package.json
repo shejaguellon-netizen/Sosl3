@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "vue-project",
+=======
+  "name": "staje",
+>>>>>>> 9e40a6f9b952f0de418c0196eae17bd9087c9d53
   "version": "0.0.0",
   "private": true,
   "type": "module",
